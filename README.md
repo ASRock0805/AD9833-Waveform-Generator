@@ -1,5 +1,7 @@
 # AD9833-Waveform-Generator
 
+![Arduino C++](https://img.shields.io/badge/Arduino-C%2B%2B-0F4C81?style=flat-square&labelColor=24292F) ![DDS SPI](https://img.shields.io/badge/DDS-SPI-0F766E?style=flat-square&labelColor=24292F) ![License MIT](https://img.shields.io/badge/License-MIT-15803D?style=flat-square&labelColor=24292F)
+
 ## Overview
 
 Arduino sketch driving an AD9833 direct digital synthesis (DDS)
